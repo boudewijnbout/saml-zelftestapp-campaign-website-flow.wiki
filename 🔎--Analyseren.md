@@ -1,0 +1,3 @@
+## Opdracht
+
+In deze sprint ga ik werken aan een nieuwe website voor mijn opdrachtgever; Mijn opdrachtgever is Eric Mintjes. Eric wilt een nieuwe website met een homepagina en een aantal detailpagina's. Mijn opdracht is dan ook om deze pagina's te ontwerpen en te bouwen tot een echte website. Het ontwerpen van deze pagina's doe ik in eerste instantie via pen en papier, maar hierna vertaal ik dit naar een digitale schets in Adobe XD. Ik ga het project bouwen door gebruik te maken van standaard HTML, CSS en JavaScript.
