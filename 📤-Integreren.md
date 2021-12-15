@@ -1,0 +1,3 @@
+## Integeren
+
+Het integreren van mijn opdracht / project was niet anders dan de andere projecten van de andere sprints. Ik voegde eerst alle bestanden toe aan git en pushte vervolgens mijn code en bestanden naar de github repository. Vervolgens zette ik in de instellingen van git de github pages feature aan op de main branch. Dit zorgt ervoor dat mijn code wordt omgevormd tot een daadwerkelijke live website via github pages. GitHub pages is eigenlijk een gratis webhost, mits je repository publiekelijk toegankelijk is op GitHub.
