@@ -1,0 +1,3 @@
+## Testen
+
+Het testen van mijn code en het testen van de website ging eigenlijk al automatisch tijdens het bouwen van de website. Hier en daar zaten er wel fouten in mijn code, maar deze heb ik er zo snel mogelijk uitgehaald of opgelost. Denk hierbij aan: typfouten, slechte classnames en een verkeerd gebruikt html element voor de semantiek. Ik heb mijn website ook getest in diverse browsers, namelijk: safari en chrome. Ik vond het fijn om te zien dat er geen enkel verschil zat tussen beide sites.
