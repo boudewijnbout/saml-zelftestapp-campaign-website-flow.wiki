@@ -24,4 +24,4 @@ Onderstaande schetsen laten het design proces van de diverse pagina's zien.
 
 ### Hoe werkt het pagina
 
-<img width="700" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/hoe-werkt-het-page.jpg">
+<img width="700" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/schets-hoewerkthet.jpg">
