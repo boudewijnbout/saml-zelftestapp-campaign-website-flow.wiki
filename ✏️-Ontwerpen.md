@@ -14,7 +14,7 @@ Onderstaande schetsen laten het design proces van de diverse pagina's zien.
 
 ### Navigatiesctructuur
 
-<img width="700" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/schets-navigatie-flow.jpg">
+<img width="700" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/schets-3.jpg">
 
 ## Digitale schetsen
 
