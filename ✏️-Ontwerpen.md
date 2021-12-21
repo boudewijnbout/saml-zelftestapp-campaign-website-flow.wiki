@@ -20,7 +20,7 @@ Onderstaande schetsen laten het design proces van de diverse pagina's zien.
 
 ### Homepagina
 
-<img width="700" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/Design-Homepage.png">
+<img width="700" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/schets-home.jpg">
 
 ### Hoe werkt het pagina
 
