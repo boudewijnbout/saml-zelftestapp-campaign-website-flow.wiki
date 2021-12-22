@@ -6,22 +6,22 @@ Onderstaande schetsen laten het design proces van de diverse pagina's zien.
 
 ### Homepagina
 
-<img width="700" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/schets-1.jpg">
-
-### Hoe werkt het pagina
-
-<img width="700" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/schets-2.jpg">
-
-### Navigatiesctructuur
-
-<img width="700" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/schets-3.jpg">
-
-## Digitale schetsen
-
-### Homepagina
-
 <img width="700" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/schets-home.jpg">
 
 ### Hoe werkt het pagina
 
 <img width="700" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/schets-hoewerkthet.jpg">
+
+### Navigatiesctructuur
+
+<img width="700" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/schets-wireflow.jpg">
+
+## Digitale schetsen
+
+### Homepagina
+
+<img width="700" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/schets-home-digitaal.jpg">
+
+### Hoe werkt het pagina
+
+<img width="700" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/schets-hoewerkthet-digitaal.jpg">
