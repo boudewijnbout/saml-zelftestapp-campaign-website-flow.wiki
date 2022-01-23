@@ -13,7 +13,7 @@ Schermafbeelding Living styleguide
 
 <br>
 
-<img width="1000" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/screenshot-styleguide.png">
+<img width="1000" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/screenshot-styleguide-testassistent.png">
 </details>
 
 Het was bij deze opdracht alleen wel erg lastig om goede inspiratie voor de website en pagina's te vinden. Dit kwam omdat het doel van deze website geen veelgebruikt onderwerp voor websites is. In andere woorden zijn er niet veel websites die hetzelfde doel hebben als de website die ik moet maken voor mijn opdrachtgever. Gelukkig heb ik na goed nadenken het primaire doel van mijn opdracht kunnen vaststellen en deze meegenomen naar de design fase.
