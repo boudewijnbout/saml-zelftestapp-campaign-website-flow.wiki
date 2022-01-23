@@ -1,48 +1,51 @@
 # Debriefing
 
-Team: Shauri en Boudewijn
+Team: Daphne Zwuup, Yasser Slaymen, Chaan Soekana, Boudewijn Bout
 <br>
-Datum: 10 januari 2022
+Datum: 7 December 2021
 <br>
-Project: Chippr Landingspagina (P.O.C)
+Project: Zelftest App Campagne Website Flow
 <br>
-Opdrachtgever: Sterre van Geest
+Opdrachtgever: Eric Mintjes
 <br>
-Versie: 1.0
+Versie: 1
 
 ## Contactgegevens
 
-- Sterre van Geest, s.van.geest@hp2consulting.nl
+- Eric Mintjes, eric.mintjes@hva.nl, 0631941612 
+- Karim Galal, karim.galal@hva.nl, 0686385126 
+- Alex Wagemakers, a.wagemakers@hva.nl, 0647795340
+- Aanvraag 6 december 2021
 
 ## Achtergrondinformatie
 
-Chippr bestaat uit een jong team van developers en designers, in samenwerking met studenten realiseert Chippr toffe projecten. Ondanks dat Chippr een startup is werken ze al met een aantal serieuze bedrijven als Beyco, Orbisk en Fullcharge.
+Het Zelftest App project is een samenwerking tussen Streeklab Haarlem en verschillende instanties binnen de HvA (Smart Asset Management Lab, HBO-ICT, CMD en FDND). 
 
 ## Opdrachtomschrijving
 
-
-Chippr wil een proof of concept met een hernieuwd design laten maken voor de nog niet bestaande landingspagina: chippr.dev. Hierbij wordt gebruik gemaakt van HTML, CSS en JavaScript. Bij deze opdracht wordt gewerkt met drie iteraties.
+De Zelftest App zit momenteel in de designfase, en er is behoefte aan een campagne website om de App te kunnen promoten en de campagne website moet voldoen aan de huisstijl en moet responsive zijn. Een eerste prototype van de campagne site is gebouwd. Verbeter de flow van de (inline navigatie) van de landingspagina en de navigatie naar de detailpagina’s.
 
 ## Aanleiding
 
-De huidige website (https://hp2consulting.nl/) past volgens de opdrachtgever niet meer bij wat Chippr wil uitstralen, het bedrijf is gegroeid. Hierbij horen zaken zoals: een nieuwe naam en logo. Hier hoort natuurlijk ook een bijpassende website bij.
+De Zelftest campagne website moet toegankelijk zijn voor iedereen. Veel ouderen en laaggeletterden zijn niet digitaal vaardig. Hoe zorgen we ervoor dat ook die doelgroep gemakkelijk door de website navigeert?
 
 ## Doelstelling
 
-De doelstelling van deze opdracht is een landingspagina opleveren, waar Chippr zich helemaal in thuis voelt qua huisstijl, verder is het belangrijk dat potentiële nieuwe klanten alle benodigde informatie over Chippr kunnen vinden op de landingspagina. Het is ook belangrijk dat e.v.t nieuwe werknemers ook goed kunnen weten waar Chippr voor staat en wat Chippr doet, hierbij hoort ook het technische aspect.
+Er moeten een aantal nieuwe details pagina’s worden gemaakt: contact, hoe werkt het en een pagina die uitlegt hoe de app omgaat met de privacy van gebruikers.
+
+## Randvoorwaarden
+
+- Website moet responsive zijn. 
+- Website moet voldoen aan de huisstijl van de opdrachtgever. 
+
+Een navigatiemenu met:
+- Een landingspagina (homepagina).
+- Een aparte detailpagina (hier kunnen de functies in).
+- Een aparte privacy pagina.
+- Een aparte over ons pagina mag wel, maar het hoeft niet.
+- Een aparte contact pagina.
 
 ## Oplevering
 
-De landingspagina wordt opgeleverd verdeeld over drie verschillende iteraties. Iteratie 1 gaat voornamelijk over het vergaren van ideeën en schetsen. Iteratie 2 gaat over het bouwen van de landingspagina en iteratie 3 gaat over het optimaliseren van de landingspagina, het e.v.t doorvoeren van feedback en andere verbeteringen doorvoeren.
-
-## Randvoorwaarden
-Het belangrijkste van de langdingspagina is dat de pagina goed moet passen bij het gevoel en uitstraling die Chippr wil geven aan zijn al bestaande of nieuwe klanten en nieuwe werknemers. Dit gevoel wordt bereikt door het goed toepassen van de huisstijl. Verder is het gewenst om de landingspagina mobiel vriendelijk te maken, maar dit is geen noodzakelijk iets in de eerste iteratie.
-
-## Gebruikers
-
-De belangrijkste doelgroepen van de nieuwe landingspagina zijn potentiële klanten en potentiële werknemers. Onderling zijn er in deze twee doelgroepen veel verschillen te vinden, denk hierbij aan: jongere mensen, oudere mensen, klanten met een groot bedrijf of juist klanten met een startup. Een kleine kanttekening is dat werknemer vaak IT gerelateerd zijn, terwijl dit bij klanten vaak of niet het geval is.
-
-## Relaties met andere projecten
-
-Er zijn bij deze opdracht geen relaties met andere projecten.
+Op 23 december 2021, leveren wij een responsive website met een goede flow, die gebaseerd is op de huisstijl, op voor de opdrachtgever.
 
