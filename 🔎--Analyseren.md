@@ -4,7 +4,7 @@ In deze sprint gaan Shauri en Boudewijn werken aan een landingspagina voor onze 
 
 ## Analyse 
 
-Wij heb bij deze opdracht constant gebruik gemaakt van de dev lifecycle, hierdoor ben ik begonnen met het analyseren van de opdracht. Zo ben ik begonnen met het maken van een live styleguide van de al bestaande homepagina van de vorige sprint. Zie onderstaande afbeelding.
+Wij heb bij deze opdracht constant gebruik gemaakt van de dev lifecycle, hierdoor zijn wij begonnen met het analyseren van de opdracht. Zo zijn wij begonnen met het maken van een live styleguide van de al bestaande homepagina van de vorige sprint. Zie onderstaande afbeelding.
 
 <details>
 <summary>
