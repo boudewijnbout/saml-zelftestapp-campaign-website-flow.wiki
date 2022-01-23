@@ -1,10 +1,10 @@
 ## Opdracht
 
-In deze sprint gaan Shauri en Boudewijn werken aan een landingspagina voor onze opdrachtgever; Onze opdrachtgever is Sterre van Geest. Sterre wil een nieuwe landingspagina laten maken. Onze opdracht is dan ook om deze pagina te ontwerpen en te bouwen tot een proof of concept (P.O.C). Het ontwerpen van deze pagina doen wij in eerste instantie met pen en papier, maar hierna vertalen Shauri en Boudewijn dit naar een digitale schets in figma. Wij gaan het project bouwen door gebruik te maken van standaard HTML, CSS en JavaScript.
+In deze sprint ga ik werken aan een nieuwe website voor mijn opdrachtgever; Mijn opdrachtgever is Eric Mintjes. Eric wilt een nieuwe website met een homepagina en een aantal detailpagina's. Mijn opdracht is dan ook om deze pagina's te ontwerpen en te bouwen tot een echte website. Het ontwerpen van deze pagina's doe ik in eerste instantie via pen en papier, maar hierna vertaal ik dit naar een digitale schets in Adobe XD. Ik ga het project bouwen door gebruik te maken van standaard HTML, CSS en JavaScript.
 
 ## Analyse 
 
-Wij heb bij deze opdracht constant gebruik gemaakt van de dev lifecycle, hierdoor zijn wij begonnen met het analyseren van de opdracht. Zo zijn wij begonnen met het maken van een live styleguide van de al bestaande homepagina van de vorige sprint. Zie onderstaande afbeelding.
+Ik heb bij deze opdracht constant gebruik gemaakt van de dev lifecycle, hierdoor ben ik begonnen met het analyseren van de opdracht. Zo ben ik begonnen met het maken van een live styleguide van de al bestaande homepagina van de vorige sprint. Zie onderstaande afbeelding.
 
 <details>
 <summary>
@@ -13,7 +13,7 @@ Schermafbeelding Living styleguide
 
 <br>
 
-<img width="1000" src="https://github.com/boudewijnbout/the-startup-chipper.dev/blob/main/assets/images/screenshot-styleguide.png">
+<img width="1000" src="https://github.com/boudewijnbout/saml-zelftestapp-campaign-website-flow/blob/main/assets/images/screenshot-styleguide.png">
 </details>
 
-Wij vonden het de eerste twee weken van deze sprint echt enorm lastig om met een goed design voorstel te komen voor de landingspagina. Dit heeft ons dan ook veel tijd gekost. Wij kwamen maar niet op een idee, omdat chipper eigenlijk een leeg canvas is. Er was geen styleguide en geen schets voor de landingspagina. Gelukkig kwamen wij in verloop van de tweede week eindelijk met wat ideeën voor de landingspagina. Deze hebben wij in de website gebouwd, onze landingspagina is dan ook verre van perfect, maar het ging voor ons om de design ideeën waar Chippr iets mee zou kunnen. 
+Het was bij deze opdracht alleen wel erg lastig om goede inspiratie voor de website en pagina's te vinden. Dit kwam omdat het doel van deze website geen veelgebruikt onderwerp voor websites is. In andere woorden zijn er niet veel websites die hetzelfde doel hebben als de website die ik moet maken voor mijn opdrachtgever. Gelukkig heb ik na goed nadenken het primaire doel van mijn opdracht kunnen vaststellen en deze meegenomen naar de design fase.
